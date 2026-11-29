@@ -27,6 +27,7 @@ Banking apps and government scheme websites mostly speak English. In 2023 I buil
 
 <div class="sx-actions">
 <a class="sx-button" href="https://vernacular-voice-bot.web.app/" target="_blank" rel="noopener">Open the live dashboard</a>
+<a class="sx-button" href="https://github.com/satvikraman/vernacular_chatbot" target="_blank" rel="noopener">See the code on GitHub</a>
 </div>
 :::
 
