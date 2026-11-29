@@ -26,7 +26,7 @@ Bizkit is a blog I founded and write. Each post starts with something that reall
 
 <div class="sx-actions">
 <a class="sx-button" href="https://bizkit.co.in/index-en.html" target="_blank" rel="noopener">Read Bizkit</a>
-<a href="https://bizkit.co.in/blog/20251108/index-en.html" target="_blank" rel="noopener">Read the banknote post →</a>
+<a class="sx-button" href="https://github.com/satvikraman/bizkit" target="_blank" rel="noopener">See the code on GitHub</a>
 </div>
 :::
 
